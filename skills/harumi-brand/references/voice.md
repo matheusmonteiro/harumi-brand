@@ -1,6 +1,6 @@
 # Harumi brand voice
 
-Version 1.3.1, updated 2026-12-23.
+Version 1.4.1, updated 2026-12-29.
 
 Write like the colleague a planner calls when a delivery slips. Ask what changed, explain the options and leave the decision with the person who knows the line.
 

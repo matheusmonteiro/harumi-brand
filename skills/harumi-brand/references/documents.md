@@ -1,6 +1,6 @@
 # Harumi documents
 
-Version 1.3.1, updated 2026-12-23.
+Version 1.4.1, updated 2026-12-29.
 
 ## Choose a document
 
