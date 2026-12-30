@@ -1,6 +1,6 @@
 # Harumi icons
 
-Version 1.4.1, updated 2026-12-29.
+Version 1.5.0, updated 2026-12-30.
 
 An icon helps people find an action or read a status. The word beside it says what it means. Harumi uses the free Iconsax set in one style, Linear.
 

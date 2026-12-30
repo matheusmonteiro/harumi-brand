@@ -1,6 +1,6 @@
 # Harumi presentations
 
-Version 1.4.1, updated 2026-12-29.
+Version 1.5.0, updated 2026-12-30.
 
 ## Start from a deck
 
